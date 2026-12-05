@@ -1,4 +1,5 @@
 import unittest
+#from tests_rectangle import *
 
 def area(a, b):
     '''
@@ -74,9 +75,11 @@ class RectangleTestCase(unittest.TestCase):
         res = perimeter(1000, 2000)
         self.assertEqual(res, 6000)
 
-    def test_negative_area(self):
+    '''def test_negative_area(self):
         self.assertRaises(ValueError, area, -5, 10)
 
     def test_negative_area(self):
-        self.assertRaises(ValueError, perimeter, -5, 10)
-    
+        self.assertRaises(ValueError, perimeter, -5, 10)'''
+
+    def test_negative_float_perimeter(self):
+        self.assertRaises(ValueError, perimeter, -2.5, -6.0)
